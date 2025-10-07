@@ -1,0 +1,117 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Configuración general */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f1bebe;
+    color: #7c4444;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Encabezado */
+header {
+    text-align: center;
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-bottom: 2px solid #752828;
+}
+
+header img {
+    margin-top: 10px;
+}
+
+/* Navegación */
+nav ul {
+    list-style: none;
+    background-color: #333;
+    text-align: center;
+    padding: 10px 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f3955f;
+}
+
+/* Secciones */
+section {
+    margin-top: 30px;
+    padding: 15px;
+    background-color: #fafafa;
+    border: 1px solid #ddd;
+}
+
+/* Artículos */
+article {
+    margin-bottom: 20px;
+}
+
+/* Aside */
+aside {
+    background-color: #e7f0f7;
+    padding: 15px;
+    margin-top: 30px;
+    border-left: 4px solid rgb(255, 0, 0);
+}
+
+/* Figuras */
+figure {
+    text-align: center;
+    margin-top: 15px;
+}
+
+figcaption {
+    font-size: 0.9em;
+    color: #b9d0eb;
+}
+
+/* Footer */
+footer {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 0.9em;
+    padding: 15px;
+    background-color: #333;
+    color: rgb(243, 184, 184);
+}
+
+/* Pseudo-elementos */
+p::first-letter {
+    font-size: 120%;
+    font-weight: bold;
+}
+
+/* Posicionamiento */
+nav {
+    position: relative;
+}
+
+/* Flexbox */
+section#favoritas article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Enlaces externos */
+a[target="_blank"]:hover {
+    text-decoration: underline;
+}
